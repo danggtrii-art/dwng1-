@@ -1,0 +1,14 @@
+[
+  {
+    "icao": "LFLL",
+    "name": "Lyon Saint-Exupery Airport",
+    "municipality": "Lyon",
+    "iso_country": "FR"
+  },
+  {
+    "icao": "KJFK",
+    "name": "John F Kennedy International Airport",
+    "municipality": "New York",
+    "iso_country": "US"
+  }
+]
